@@ -102,7 +102,7 @@ def _energy(
         key=key,
         name=name,
         pair=(high, low),
-        scale=0.01,
+        scale=1,
         native_unit_of_measurement=UnitOfEnergy.KILO_WATT_HOUR,
         device_class=SensorDeviceClass.ENERGY,
         state_class=SensorStateClass.TOTAL_INCREASING,
